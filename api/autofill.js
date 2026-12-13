@@ -56,7 +56,7 @@ Examples:
 - Mai Tai (rum, lime, orgeat, orange curaçao): golden orange = #e8a030`;
 
   try {
-    const text = await callAnthropic(prompt, 1000);
+    const text = await callAnthropic(prompt, 4000);
     res.json({ content: [{ type: "text", text }] });
   } catch (e) {
     console.error("autofill exception:", e.message);
